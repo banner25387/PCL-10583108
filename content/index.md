@@ -2,6 +2,8 @@
 title: リー ペイイー👾
 --- 
 
+![](/static/banner.jpg)
+
 
 **ストーリーノート**
 
